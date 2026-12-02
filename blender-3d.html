@@ -235,6 +235,13 @@
 
     .img-overflow { overflow: hidden; }
 
+    /* Imagen cuadrada completa, sin recorte */
+    .project-main-img.img-contain {
+      object-fit: contain;
+      object-position: center;
+      background: var(--surface2);
+    }
+
     /* INFO ROW */
     .project-info-row {
       display: grid;
@@ -537,12 +544,12 @@
 
   <!-- PROYECTO 3: KYRION -->
   <div class="project-block fade-in">
-    <!-- Para mostrar una imagen, reemplaza el div "project-placeholder" por:
-         <img class="project-main-img" src="TU-IMAGEN.jpg" alt="Kyrion, The Mountain Warrior" /> -->
     <div class="img-overflow">
-      <div class="project-placeholder">
-        <span>Kyrion</span>
-      </div>
+      <img
+        class="project-main-img img-contain"
+        src="FRENTE.jpg"
+        alt="Kyrion, The Mountain Warrior"
+      />
     </div>
     <div class="project-info-row">
       <div>
