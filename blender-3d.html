@@ -219,6 +219,20 @@
 
     .project-block:hover .project-main-img { transform: scale(1.02); }
 
+    .project-placeholder {
+      width: 100%;
+      height: 320px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a0a0a, #111 60%, #2a0e0e);
+      border-bottom: 1px solid var(--border);
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      letter-spacing: 0.15em;
+      color: rgba(255,255,255,0.12);
+    }
+
     .img-overflow { overflow: hidden; }
 
     /* INFO ROW */
@@ -517,6 +531,56 @@
       <div class="stat">
         <span class="stat-label">Software</span>
         <span class="stat-val">Blender</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROYECTO 3: KYRION -->
+  <div class="project-block fade-in">
+    <!-- Para mostrar una imagen, reemplaza el div "project-placeholder" por:
+         <img class="project-main-img" src="TU-IMAGEN.jpg" alt="Kyrion, The Mountain Warrior" /> -->
+    <div class="img-overflow">
+      <div class="project-placeholder">
+        <span>Kyrion</span>
+      </div>
+    </div>
+    <div class="project-info-row">
+      <div>
+        <div class="project-subtitulo">Personaje 3D · Stylized Character</div>
+        <div class="project-nombre">Kyrion, The Mountain Warrior</div>
+        <p class="project-descripcion">
+          Entre la niebla y la piedra vive Kyrion. Personaje estilizado en 3D,
+          pensado desde el color y la silueta: rojo y oro como marca visual,
+          bastón como herramienta de un camino que apenas comienza.
+          Diseño de personaje estilizado, con énfasis en composición de color
+          y lectura de forma.
+        </p>
+      </div>
+      <div class="project-meta">
+        <span class="meta-tag red">Blender</span>
+        <span class="meta-tag">Substance 3D Painter</span>
+        <span class="meta-tag">Unreal Engine</span>
+        <a href="https://www.artstation.com/artwork/lEReOz" target="_blank" class="btn-artstation">
+          Ver en ArtStation ↗
+        </a>
+      </div>
+    </div>
+    <div class="project-stats">
+      <div class="stat">
+        <span class="stat-label">Personaje</span>
+        <span class="stat-val">Kyrion</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Estilo</span>
+        <span class="stat-val">Estilizado</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Enfoque</span>
+        <span class="stat-val">Color &amp; Silueta</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Software</span>
+        <span class="stat-val">Blender + Substance + Unreal</span>
       </div>
     </div>
   </div>
