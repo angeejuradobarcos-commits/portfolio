@@ -235,13 +235,6 @@
 
     .img-overflow { overflow: hidden; }
 
-    /* Imagen cuadrada completa, sin recorte */
-    .project-main-img.img-contain {
-      object-fit: contain;
-      object-position: center;
-      background: var(--surface2);
-    }
-
     /* INFO ROW */
     .project-info-row {
       display: grid;
@@ -546,7 +539,8 @@
   <div class="project-block fade-in">
     <div class="img-overflow">
       <img
-        class="project-main-img img-contain"
+        class="project-main-img"
+        style="object-position: center 15%;"
         src="FRENTE.jpg"
         alt="Kyrion, The Mountain Warrior"
       />
